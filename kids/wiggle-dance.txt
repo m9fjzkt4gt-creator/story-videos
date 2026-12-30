@@ -1,0 +1,6 @@
+wiggle|Wiggle like a worm!
+hop|Hop like a bunny!
+flap|Flap like a bird!
+stomp|Stomp like a dino!
+spin|Spin and touch your toes!
+freeze|Now FREEZE!

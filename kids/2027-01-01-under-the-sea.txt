@@ -1,0 +1,6 @@
+wiggle|Wiggle like a little fish!
+hop|Hop like a happy shrimp!
+flap|Flap like a manta ray!
+stomp|Stomp your feet like a crab!
+spin|Twirl like a sea star!
+freeze|Freeze like a quiet clam!
